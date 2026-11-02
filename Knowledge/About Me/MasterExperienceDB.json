@@ -325,28 +325,17 @@
     },
     {
       "company": "Apple",
-      "title": "Business Expert",
+      "title": "MDM Presales",
+      "official_title": "Business Expert",
       "start": "Jan 2020",
       "end": "Mar 2021",
       "location": "Hong Kong SAR",
       "employment_type": "Full-time",
       "date_conflict": "LinkedIn as of 2026-08-19 shows Business Expert Jan 2020 - Jul 2022 and Operation Data Analyst Jul 2022 - Aug 2023; stored dates are the 2026-07-13 user-confirmed record; unresolved pending Apple contract/promotion letter",
-      "narrative": "Consultative B2B account ownership: needs discovery, solution positioning, revenue generation, and workforce optimisation across Apple's flagship retail environment.",
+      "narrative": "MDM presales for business accounts: needs discovery, MDM and device-deployment solution positioning (Apple Business Manager, Jamf), objection handling and qualification, with matured opportunities handed to corporate sales. Also workforce optimisation across Apple's flagship retail environment.",
       "master_bullets": [
         {
-          "text": "Generated GBP 350,000 in new B2B pipeline across a 50+ account portfolio by running discovery, solution positioning and qualification end to end, then escalating matured accounts to the corporate sales team to close.",
-          "competencies": [
-            "value-engineering",
-            "discovery",
-            "stakeholder-management"
-          ],
-          "status": "verified",
-          "source": "interview-2026-07-28",
-          "correction": "Previously claimed as generated revenue with 7 partnerships and 30% regional market penetration stacked into one bullet. User confirmed 2026-07-28 it was pipeline, with some deals closed by the corporate team. The 30% penetration figure could not be sourced and was cut.",
-          "note": "This framing maps directly onto the SE motion: generate and advance, hand off to close. Lead with it."
-        },
-        {
-          "text": "Closed a GBP 50,000 deal with Hong Kong broadcaster Viu TV over 3 months, working it from a walk-in store visit into a qualified opportunity, building credibility through hands-on technical support and a custom business pricing portal, then clearing their device-management objection by upselling MDM.",
+          "text": "Closed a GBP 50,000 deal with Hong Kong broadcaster Viu TV in 3 months, turning a walk-in store visit into a qualified opportunity through hands-on technical support and a custom business pricing portal, then clearing the client's device-management objection by upselling MDM.",
           "competencies": [
             "discovery",
             "objection-handling",
@@ -357,14 +346,17 @@
           "note": "Never sum this with the GBP 350,000 pipeline figure. Overlap is unresolved, so keep them apart."
         },
         {
-          "text": "Shifted the team from reactive tracking to proactive retention by running a diagnostic across the 50+ account portfolio that isolated 12 root causes of revenue variance.",
+          "text": "Generated GBP 350,000 in new B2B pipeline across a 50+ account portfolio, including MDM and device-deployment solutions on Apple Business Manager and Jamf, by running presales discovery, solution positioning and qualification end to end before handing matured accounts to the corporate sales team to close.",
           "competencies": [
+            "value-engineering",
             "discovery",
-            "value-engineering"
+            "stakeholder-management"
           ],
-          "status": "needs_grounding",
+          "status": "verified",
           "source": "interview-2026-07-28",
-          "note": "The '12 root causes' figure has not been reconstructed."
+          "correction": "Previously claimed as generated revenue with 7 partnerships and 30% regional market penetration stacked into one bullet. User confirmed 2026-07-28 it was pipeline, with some deals closed by the corporate team. The 30% penetration figure could not be sourced and was cut.",
+          "note": "This framing maps directly onto the SE motion: generate and advance, hand off to close. Lead with it.",
+          "update_2026_11_02": "User stated the pipeline was partly MDM/device-deployment and that Apple Business Manager and Jamf were the platforms positioned. MDM share of the GBP 350,000 is unknown: never state an MDM-specific amount."
         },
         {
           "text": "Onboarded 12 portfolio accounts onto custom stores with post-sales service coverage.",
@@ -392,8 +384,19 @@
           ],
           "status": "secondary",
           "source": "interview-2026-07-28"
+        },
+        {
+          "text": "Shifted the team from reactive tracking to proactive retention by running a diagnostic across the 50+ account portfolio that isolated 12 root causes of revenue variance.",
+          "competencies": [
+            "discovery",
+            "value-engineering"
+          ],
+          "status": "needs_grounding",
+          "source": "interview-2026-07-28",
+          "note": "The '12 root causes' figure has not been reconstructed."
         }
-      ]
+      ],
+      "title_note": "Display title chosen by the user on 2026-11-02 to reflect the MDM presales function. Apple HR records and LinkedIn show the official title Business Expert: use official_title on background-check and employment-history forms."
     },
     {
       "company": "Apple",
@@ -1708,7 +1711,8 @@
     "not_self_built": [
       "BoC anomaly-detection prototype (specced, developer built)",
       "The four excluded github.com/chanyinkwan repos (purchased)"
-    ]
+    ],
+    "mdm_platforms": "Apple Business Manager and Jamf, positioned in MDM presales at Apple (user-stated 2026-11-02). No device or deal counts known: keep MDM volume narrative-only."
   },
   "independent_projects_flag": "The 7 entries in independent_projects were NOT re-grounded in the 2026-07-28 pass. Given that the freelance repos turned out to be purchased, verify each one personally before it reaches a CV. Treat status:verified in this array as unproven."
 }

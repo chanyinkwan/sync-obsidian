@@ -176,12 +176,15 @@
     "scheduled": "scheduled",
     "contexts": "contexts",
     "projects": "projects",
+    "attachments": "attachments",
+    "assignees": "assignees",
     "timeEstimate": "timeEstimate",
     "completedDate": "completedDate",
     "dateCreated": "dateCreated",
     "dateModified": "dateModified",
     "recurrence": "recurrence",
     "recurrenceAnchor": "recurrence_anchor",
+    "recurrenceOriginalDate": "recurrence_original_date",
     "recurrenceParent": "recurrence_parent",
     "occurrenceDate": "occurrence_date",
     "occurrenceMaterialization": "occurrence_materialization",
@@ -591,10 +594,6 @@
   "maintainDueDateOffsetInRecurring": false,
   "resetCheckboxesOnRecurrence": false,
   "useFrontmatterMarkdownLinks": false,
-  "googleOAuthClientId": "",
-  "googleOAuthClientSecret": "",
-  "microsoftOAuthClientId": "",
-  "microsoftOAuthClientSecret": "",
   "enableGoogleCalendar": false,
   "enableMicrosoftCalendar": false,
   "disableCalendarOnMobile": false,
@@ -619,7 +618,7 @@
     "defaultReminderMinutes": null
   },
   "enableDebugLogging": false,
-  "lastSeenVersion": "4.11.1",
+  "lastSeenVersion": "4.15.0",
   "googleCalendarSyncQueue": [
     {
       "taskPath": "Operation Note/Create task for Cyber Security Exam + Revision.md",
@@ -1992,5 +1991,9 @@
     }
   ],
   "lastSelectedTaskPath": "Tasks/Material Preparation.md",
-  "lastNotifiedReleaseVersion": "4.14.0"
+  "lastNotifiedReleaseVersion": "4.15.0",
+  "occurrenceFilenameTemplate": "",
+  "occurrenceFilenameTemplateProperty": "occurrenceFilenameTemplate",
+  "nlpEnterToSubmit": false,
+  "completionMenuAsSubmenu": true
 }
