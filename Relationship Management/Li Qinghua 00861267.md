@@ -3,7 +3,7 @@ type: contact
 category: internal
 name: Li Qinghua
 employee_id: "00861267"
-aka: 李清華
+aka: 李清華、華哥
 org: Huawei CBG — 大T · GTM & Solutions 團隊
 role: GTM & Solutions head(類二把手)
 location:
