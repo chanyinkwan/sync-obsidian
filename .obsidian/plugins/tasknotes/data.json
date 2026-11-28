@@ -1,7 +1,7 @@
 {
-  "tasksFolder": "/Tasks",
+  "tasksFolder": "30 Actions & CRM/Tasks",
   "moveArchivedTasks": false,
-  "archiveFolder": "TaskNotes/Archive",
+  "archiveFolder": "30 Actions & CRM/Tasks/Archive",
   "taskTag": "task",
   "taskIdentificationMethod": "tag",
   "hideIdentifyingTagsInCards": false,
@@ -27,9 +27,9 @@
     "defaultRecurrence": "none",
     "defaultDueDate": "none",
     "defaultDueTime": "none",
-    "defaultScheduledDate": "today",
+    "defaultScheduledDate": "none",
     "defaultScheduledTime": "none",
-    "bodyTemplate": "Template/Task Body Template",
+    "bodyTemplate": "00 System/Templates/Task Body Template",
     "useBodyTemplate": true,
     "occurrenceBodyTemplate": "",
     "useOccurrenceBodyTemplate": false,
@@ -175,7 +175,7 @@
     "due": "due",
     "scheduled": "scheduled",
     "contexts": "contexts",
-    "projects": "projects",
+    "projects": "parent",
     "attachments": "attachments",
     "assignees": "assignees",
     "timeEstimate": "timeEstimate",
@@ -583,13 +583,13 @@
   "enableMdbaseSpec": false,
   "autoCreateDefaultBasesFiles": true,
   "commandFileMapping": {
-    "open-calendar-view": "TaskNotes/Views/mini-calendar-default.base",
-    "open-kanban-view": "TaskNotes/Views/kanban-default.base",
-    "open-tasks-view": "TaskNotes/Views/tasks-default.base",
-    "open-advanced-calendar-view": "TaskNotes/Views/calendar-default.base",
-    "open-agenda-view": "TaskNotes/Views/agenda-default.base",
-    "pomodoro-stats-base": "TaskNotes/Views/pomodoro-stats.base",
-    "relationships": "TaskNotes/Views/relationships.base"
+    "open-calendar-view": "00 System/Bases/mini-calendar-default.base",
+    "open-kanban-view": "00 System/Bases/kanban-default.base",
+    "open-tasks-view": "00 System/Bases/tasks-default.base",
+    "open-advanced-calendar-view": "00 System/Bases/calendar-default.base",
+    "open-agenda-view": "00 System/Bases/agenda-default.base",
+    "pomodoro-stats-base": "00 System/Bases/pomodoro-stats.base",
+    "relationships": "00 System/Bases/relationships.base"
   },
   "maintainDueDateOffsetInRecurring": false,
   "resetCheckboxesOnRecurrence": false,
@@ -777,7 +777,7 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Operation Note/Tidy up Meeting - July Relationship and Product Training - Transcript.md",
+      "taskPath": "30 Actions & CRM/Meetings/Tidy up Meeting - July Relationship and Product Training - Transcript.md",
       "requestedAt": 1783680029602,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -801,7 +801,7 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/SA 00 - Exam Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/SA 00 - Exam Prep.md",
       "requestedAt": 1784291842716,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -825,7 +825,7 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/call ritz carlton for confirming the menu with selina.md",
+      "taskPath": "30 Actions & CRM/Tasks/call ritz carlton for confirming the menu with selina.md",
       "requestedAt": 1784881028241,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -849,7 +849,7 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Map On-going Project in Task Note.md",
+      "taskPath": "30 Actions & CRM/Tasks/Map On-going Project in Task Note.md",
       "requestedAt": 1786099958493,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -861,7 +861,7 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Amazon Product Level Category Identification.md",
+      "taskPath": "30 Actions & CRM/Tasks/Amazon Product Level Category Identification.md",
       "requestedAt": 1786112813178,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -873,67 +873,67 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Background Research on Trip.com.md",
+      "taskPath": "30 Actions & CRM/Tasks/Background Research on Trip.com.md",
       "requestedAt": 1786294619578,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Amazon MBB Product Categorising.md",
+      "taskPath": "30 Actions & CRM/Tasks/Amazon MBB Product Categorising.md",
       "requestedAt": 1786353815342,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Write in sell out data - Amazon.md",
+      "taskPath": "30 Actions & CRM/Tasks/Write in sell out data - Amazon.md",
       "requestedAt": 1786354928729,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Competencies Prep with Stories - Trip.biz Interview.md",
+      "taskPath": "30 Actions & CRM/Tasks/Competencies Prep with Stories - Trip.biz Interview.md",
       "requestedAt": 1786358157934,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Portfolio Preparation - Trip.biz.md",
+      "taskPath": "30 Actions & CRM/Tasks/Portfolio Preparation - Trip.biz.md",
       "requestedAt": 1786362273616,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/How my day to day looks like - match with Product Manager.md",
+      "taskPath": "30 Actions & CRM/Tasks/How my day to day looks like - match with Product Manager.md",
       "requestedAt": 1786362758620,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/First Mock Interview.md",
+      "taskPath": "30 Actions & CRM/Tasks/First Mock Interview.md",
       "requestedAt": 1786369181458,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/依照這個資訊和參考，收集一下信息，匯總成一段和記的內容.md",
+      "taskPath": "30 Actions & CRM/Tasks/依照這個資訊和參考，收集一下信息，匯總成一段和記的內容.md",
       "requestedAt": 1787042488608,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Proglove Interview Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/Proglove Interview Prep.md",
       "requestedAt": 1787043086867,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/德國 B636 流量優化.md",
+      "taskPath": "30 Actions & CRM/Tasks/德國 B636 流量優化.md",
       "requestedAt": 1787044421261,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/8 月和記月報.md",
+      "taskPath": "30 Actions & CRM/Tasks/8 月和記月報.md",
       "requestedAt": 1787049382117,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -945,13 +945,13 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/feedback on interview prep skills.md",
+      "taskPath": "30 Actions & CRM/Tasks/feedback on interview prep skills.md",
       "requestedAt": 1787136621427,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/H173首銷.md",
+      "taskPath": "30 Actions & CRM/Tasks/H173首銷.md",
       "requestedAt": 1787150572286,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -963,37 +963,37 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/E6888圈量.md",
+      "taskPath": "30 Actions & CRM/Tasks/E6888圈量.md",
       "requestedAt": 1787151541954,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/商務授權統一調整.md",
+      "taskPath": "30 Actions & CRM/Tasks/商務授權統一調整.md",
       "requestedAt": 1787151619242,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Brovi服務退換能力建設.md",
+      "taskPath": "30 Actions & CRM/Tasks/Brovi服務退換能力建設.md",
       "requestedAt": 1787151695080,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Brovi透明計劃.md",
+      "taskPath": "30 Actions & CRM/Tasks/Brovi透明計劃.md",
       "requestedAt": 1787151782653,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Super MiFi (E6898) 上市.md",
+      "taskPath": "30 Actions & CRM/Tasks/Super MiFi (E6898) 上市.md",
       "requestedAt": 1787151872030,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Brovi B 影片頁面入口.md",
+      "taskPath": "30 Actions & CRM/Tasks/Brovi B 影片頁面入口.md",
       "requestedAt": 1787152012069,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -1023,25 +1023,25 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/SCQA Prep 21-8-2026.md",
+      "taskPath": "30 Actions & CRM/Tasks/SCQA Prep 21-8-2026.md",
       "requestedAt": 1787300126459,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Finalise Meeting Minutes.md",
+      "taskPath": "30 Actions & CRM/Tasks/Finalise Meeting Minutes.md",
       "requestedAt": 1787561393126,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Cogna Interview Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/Cogna Interview Prep.md",
       "requestedAt": 1787562686447,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/SCQA Prep Amazon Focused.md",
+      "taskPath": "30 Actions & CRM/Tasks/SCQA Prep Amazon Focused.md",
       "requestedAt": 1787577237094,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -1059,13 +1059,13 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/9月月報.md",
+      "taskPath": "30 Actions & CRM/Tasks/9月月報.md",
       "requestedAt": 1787739922913,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Material Preparation.md",
+      "taskPath": "30 Actions & CRM/Tasks/Material Preparation.md",
       "requestedAt": 1787905167271,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -1077,25 +1077,25 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Decompose First Principle Prompt into First Principle Logic-driven Skill.md",
+      "taskPath": "30 Actions & CRM/Tasks/Decompose First Principle Prompt into First Principle Logic-driven Skill.md",
       "requestedAt": 1787905608130,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Material 2.md",
+      "taskPath": "30 Actions & CRM/Tasks/Material 2.md",
       "requestedAt": 1787931852956,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Material Reflection.md",
+      "taskPath": "30 Actions & CRM/Tasks/Material Reflection.md",
       "requestedAt": 1788337230410,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Build Amazon Work Station.md",
+      "taskPath": "30 Actions & CRM/Tasks/Build Amazon Work Station.md",
       "requestedAt": 1788424152042,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -1107,25 +1107,25 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Build Monthly Hutchison Mobile Price Report.md",
+      "taskPath": "30 Actions & CRM/Tasks/Build Monthly Hutchison Mobile Price Report.md",
       "requestedAt": 1788429053790,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Write off two earphones for felix under cheng's account.md",
+      "taskPath": "30 Actions & CRM/Tasks/Write off two earphones for felix under cheng's account.md",
       "requestedAt": 1788787211241,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Geotab Interview Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/Geotab Interview Prep.md",
       "requestedAt": 1789114618827,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Amazon One sentence summary on sales.md",
+      "taskPath": "30 Actions & CRM/Tasks/Amazon One sentence summary on sales.md",
       "requestedAt": 1789143049649,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -1137,37 +1137,37 @@
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Goal Writing.md",
+      "taskPath": "30 Actions & CRM/Tasks/Goal Writing.md",
       "requestedAt": 1789735559209,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Price Planning for BF.md",
+      "taskPath": "30 Actions & CRM/Tasks/Price Planning for BF.md",
       "requestedAt": 1789737672782,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Apply for Watch Sample.md",
+      "taskPath": "30 Actions & CRM/Tasks/Apply for Watch Sample.md",
       "requestedAt": 1791295580041,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Share with zengli on what is my learning throughout the last four months.md",
+      "taskPath": "30 Actions & CRM/Tasks/Share with zengli on what is my learning throughout the last four months.md",
       "requestedAt": 1791297528848,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/PD2 2026 Reflection.md",
+      "taskPath": "30 Actions & CRM/Tasks/PD2 2026 Reflection.md",
       "requestedAt": 1791388343406,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
     },
     {
-      "taskPath": "Tasks/Projectising Telecom Price Tracking System.md",
+      "taskPath": "30 Actions & CRM/Tasks/Projectising Telecom Price Tracking System.md",
       "requestedAt": 1791796728241,
       "attempts": 0,
       "lastError": "Google Calendar sync is not ready"
@@ -1186,7 +1186,7 @@
       "endTime": "2026-06-18T10:01:57.160+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": false,
       "activePeriods": [
         {
@@ -1201,7 +1201,7 @@
       "endTime": "2026-06-18T11:19:18.481+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1230,7 +1230,7 @@
       "endTime": "2026-06-18T16:04:40.371+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1259,7 +1259,7 @@
       "endTime": "2026-06-19T11:09:35.903+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1274,7 +1274,7 @@
       "endTime": "2026-06-22T08:44:59.029+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1289,7 +1289,7 @@
       "endTime": "2026-06-22T09:10:10.972+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1304,7 +1304,7 @@
       "endTime": "2026-06-22T09:37:15.050+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Fill FWA Roadmap Section 1.3.md",
+      "taskPath": "30 Actions & CRM/Tasks/Fill FWA Roadmap Section 1.3.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1509,7 +1509,7 @@
       "endTime": "2026-06-29T11:35:58.445+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Cyber Security Exam + Revision.md",
+      "taskPath": "30 Actions & CRM/Tasks/Cyber Security Exam + Revision.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1554,7 +1554,7 @@
       "endTime": "2026-07-02T14:41:31.830+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Vault System Diagnosis.md",
+      "taskPath": "30 Actions & CRM/Tasks/Vault System Diagnosis.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1698,7 +1698,7 @@
       "endTime": "2026-07-08T11:11:37.595+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/8-7-2026 SCQA Meeting.md",
+      "taskPath": "30 Actions & CRM/Tasks/8-7-2026 SCQA Meeting.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1758,7 +1758,7 @@
       "endTime": "2026-07-08T15:05:06.486+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/SCQA O1 - Paddington Office Map.md",
+      "taskPath": "30 Actions & CRM/Tasks/SCQA O1 - Paddington Office Map.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1773,7 +1773,7 @@
       "endTime": "2026-07-08T15:30:13.781+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/SCQA O1 - Paddington Office Map.md",
+      "taskPath": "30 Actions & CRM/Tasks/SCQA O1 - Paddington Office Map.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1803,7 +1803,7 @@
       "endTime": "2026-07-09T14:28:08.090+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/8-7-2026 SCQA Meeting.md",
+      "taskPath": "30 Actions & CRM/Tasks/8-7-2026 SCQA Meeting.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1832,7 +1832,7 @@
       "endTime": "2026-07-09T14:58:29.577+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/8-7-2026 SCQA Meeting.md",
+      "taskPath": "30 Actions & CRM/Tasks/8-7-2026 SCQA Meeting.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1861,7 +1861,7 @@
       "endTime": "2026-07-14T09:57:27.464+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/TSMP In and Out Record.md",
+      "taskPath": "30 Actions & CRM/Tasks/TSMP In and Out Record.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1876,7 +1876,7 @@
       "endTime": "2026-07-21T15:25:42.224+01:00",
       "plannedDuration": 45,
       "type": "work",
-      "taskPath": "Tasks/SA 00 - Exam Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/SA 00 - Exam Prep.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1891,7 +1891,7 @@
       "endTime": "2026-07-21T15:38:30.849+01:00",
       "plannedDuration": 10,
       "type": "work",
-      "taskPath": "Tasks/SA 00 - Exam Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/SA 00 - Exam Prep.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1920,7 +1920,7 @@
       "endTime": "2026-07-22T17:39:34.698+01:00",
       "plannedDuration": 60,
       "type": "work",
-      "taskPath": "Tasks/SA 00 - Exam Prep.md",
+      "taskPath": "30 Actions & CRM/Tasks/SA 00 - Exam Prep.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1935,7 +1935,7 @@
       "endTime": "2026-08-26T11:23:37.570+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/8 月和記月報.md",
+      "taskPath": "30 Actions & CRM/Tasks/8 月和記月報.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1950,7 +1950,7 @@
       "endTime": "2026-08-28T09:57:47.424+01:00",
       "plannedDuration": 25,
       "type": "work",
-      "taskPath": "Tasks/Material Preparation.md",
+      "taskPath": "30 Actions & CRM/Tasks/Material Preparation.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1965,7 +1965,7 @@
       "endTime": "2026-08-30T19:29:54.560+01:00",
       "plannedDuration": 20,
       "type": "work",
-      "taskPath": "Tasks/Material Preparation.md",
+      "taskPath": "30 Actions & CRM/Tasks/Material Preparation.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1980,7 +1980,7 @@
       "endTime": "2026-08-30T19:59:52.318+01:00",
       "plannedDuration": 20,
       "type": "work",
-      "taskPath": "Tasks/Material Preparation.md",
+      "taskPath": "30 Actions & CRM/Tasks/Material Preparation.md",
       "completed": true,
       "activePeriods": [
         {
@@ -1990,8 +1990,8 @@
       ]
     }
   ],
-  "lastSelectedTaskPath": "Tasks/Material Preparation.md",
-  "lastNotifiedReleaseVersion": "4.15.0",
+  "lastSelectedTaskPath": "30 Actions & CRM/Tasks/Material Preparation.md",
+  "lastNotifiedReleaseVersion": "5.0.5",
   "occurrenceFilenameTemplate": "",
   "occurrenceFilenameTemplateProperty": "occurrenceFilenameTemplate",
   "nlpEnterToSubmit": false,

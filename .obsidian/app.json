@@ -1,3 +1,6 @@
 {
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "00 System/Attachments",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "10 Inbox"
 }

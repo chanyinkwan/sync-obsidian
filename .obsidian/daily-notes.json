@@ -1,6 +1,6 @@
 {
-  "folder": "Operation Note",
+  "folder": "30 Actions & CRM/Periodic/Daily",
   "format": "D-M-YYYY [Daily Operations]",
-  "template": "Template/Daily Operations Template",
+  "template": "00 System/Templates/Daily Operations Template",
   "autorun": false
 }

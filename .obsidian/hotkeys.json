@@ -1,28 +1,58 @@
 {
-  "ai-chat-sidebar:new-conversation": [
+  "tasknotes:create-new-task": [
     {
       "modifiers": [
-        "Mod"
+        "Alt"
       ],
-      "key": "A"
+      "key": "T"
     }
   ],
-  "templater-obsidian:Template/Interview Prep Tracker Template.md": [
+  "daily-notes": [
     {
       "modifiers": [
-        "Mod",
-        "Shift"
+        "Alt"
       ],
-      "key": "I"
+      "key": "D"
     }
   ],
-  "templater-obsidian:Template/Meeting Transcript Intake Template.md": [
+  "file-explorer:new-file": [
     {
       "modifiers": [
-        "Mod",
-        "Shift"
+        "Alt"
+      ],
+      "key": "N"
+    }
+  ],
+  "templater-obsidian:create-00 System/Templates/Weekly Template.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "W"
+    }
+  ],
+  "templater-obsidian:create-00 System/Templates/Goal Template.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "G"
+    }
+  ],
+  "templater-obsidian:create-00 System/Templates/Meeting Transcript Intake Template.md": [
+    {
+      "modifiers": [
+        "Alt"
       ],
       "key": "M"
+    }
+  ],
+  "templater-obsidian:create-00 System/Templates/Plan Template.md": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "P"
     }
   ]
 }

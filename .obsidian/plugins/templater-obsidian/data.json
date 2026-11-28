@@ -1,6 +1,6 @@
 {
   "command_timeout": 5,
-  "templates_folder": "Template",
+  "templates_folder": "00 System/Templates",
   "templates_pairs": [
     [
       "",
@@ -24,8 +24,10 @@
     }
   ],
   "enabled_templates_hotkeys": [
-    "Template/Interview Prep Tracker Template.md",
-    "Template/Meeting Transcript Intake Template.md"
+    "00 System/Templates/Meeting Transcript Intake Template.md",
+    "00 System/Templates/Weekly Template.md",
+    "00 System/Templates/Goal Template.md",
+    "00 System/Templates/Plan Template.md"
   ],
   "startup_templates": [],
   "syntax_highlighting": true,

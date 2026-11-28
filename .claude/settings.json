@@ -1,0 +1,26 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"C:/Users/k84450674/Desktop/Career Journey/00 System/Scripts/decision_log.py\" --agent claude",
+            "async": true
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python -I \"C:/Users/k84450674/Desktop/Career Journey/00 System/Scripts/decision_log.py\" --session-start",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,2 +1,0 @@
-[[Fable Field Guide]]
-[[skill]]

@@ -1,0 +1,324 @@
+{
+	"nodes": [
+		{
+			"id": "g30",
+			"type": "group",
+			"x": 1360,
+			"y": -260,
+			"width": 900,
+			"height": 1334,
+			"color": "5",
+			"label": "30 Actions & CRM · layers 4-5 · execution, rhythm, relationships"
+		},
+		{
+			"id": "g50",
+			"type": "group",
+			"x": 2760,
+			"y": -260,
+			"width": 440,
+			"height": 1334,
+			"color": "1",
+			"label": "50 References · read-only input"
+		},
+		{
+			"id": "g00",
+			"type": "group",
+			"x": 0,
+			"y": -260,
+			"width": 420,
+			"height": 1334,
+			"color": "6",
+			"label": "00 System · schema layer"
+		},
+		{
+			"id": "g20",
+			"type": "group",
+			"x": 900,
+			"y": -260,
+			"width": 420,
+			"height": 1334,
+			"color": "4",
+			"label": "20 North Star · layers 1-3 · infinite to finite"
+		},
+		{
+			"id": "g40",
+			"type": "group",
+			"x": 2300,
+			"y": -260,
+			"width": 420,
+			"height": 1334,
+			"color": "3",
+			"label": "40 Knowledge · evergreen"
+		},
+		{
+			"id": "g10",
+			"type": "group",
+			"x": 460,
+			"y": -260,
+			"width": 400,
+			"height": 1334,
+			"color": "2",
+			"label": "10 Inbox · capture and triage"
+		},
+		{
+			"id": "root",
+			"type": "text",
+			"text": "# Career Journey/\n`.agents/` single source of AI skills (9) · `.claude/` agents + CLAUDE.md, skills symlinked to `../.agents/skills` · `.codex/` `.gstack/` `.obsidian/` `.gitignore`\n\n**搬後現實：** skills 而家得 4 個（fill-daily-log · interview-prep · plan-daily-ops · tidy-meeting-transcript），唔係 9。symlink 喺搬檔後先做。",
+			"x": 0,
+			"y": -500,
+			"width": 3200,
+			"height": 200
+		},
+		{
+			"id": "bases",
+			"type": "text",
+			"text": "**Bases/**\nActions · CRM_Pipeline · 12_Week_Sprint · Weekly_Triage\n\n**← 搬入：** `TaskNotes/Views/` 9 個現有 .base\n**要新建：** 上面 4 個（而家唔存在）",
+			"x": 20,
+			"y": -200,
+			"width": 380,
+			"height": 248
+		},
+		{
+			"id": "triage",
+			"type": "text",
+			"text": "Cleared weekly through the **Weekly_Triage** view. Every note leaves as a Task, a Knowledge note, or the bin.",
+			"x": 480,
+			"y": 42,
+			"width": 360,
+			"height": 196
+		},
+		{
+			"id": "refs",
+			"type": "text",
+			"text": "**50 References/**\nJob Hunt · Life at Huawei · Cyber Security · Books · raw transcripts\n\n**← 搬入：** `Knowledge/Source/**` 約 265 檔 + `CV Generator/` + Transcript `Raw/`\n**保留子資料夾**：10 間公司各有同名 Outcome.md / Role Brief.md，平放會撞名",
+			"x": 2780,
+			"y": -200,
+			"width": 400,
+			"height": 352
+		},
+		{
+			"id": "rule",
+			"type": "text",
+			"text": "Rule: never edit here. Distil into 40 Knowledge, then link back.",
+			"x": 2780,
+			"y": 172,
+			"width": 400,
+			"height": 118
+		},
+		{
+			"id": "cfg",
+			"type": "text",
+			"text": "**Config & Constants/**\nshared properties, automation rules, global variables\n\n**← 搬入：** `Knowledge/Constants/` 2 檔",
+			"x": 20,
+			"y": 68,
+			"width": 380,
+			"height": 248
+		},
+		{
+			"id": "tpl",
+			"type": "text",
+			"text": "**Templates/**\none YAML schema: Identity, Goal, Plan, Project, JD/Deal, Task, Meeting, Periodic\n\n**← 搬入：** `Template/` 16 檔\n**要新寫：** Identity · Goal · Plan · Deal · Company · Monthly · Quarterly · Yearly",
+			"x": 20,
+			"y": 336,
+			"width": 380,
+			"height": 352
+		},
+		{
+			"id": "att",
+			"type": "text",
+			"text": "**Attachments/**\npasted images and PDFs, renamed `${notename}-${date}`\n\n**← 搬入：** 根目錄 6 張 Pasted image + 1 PDF",
+			"x": 20,
+			"y": 708,
+			"width": 380,
+			"height": 222
+		},
+		{
+			"id": "inbox",
+			"type": "text",
+			"text": "**10 Inbox/**\nunprocessed dumps and Seed notes\n\n**← 搬入：** `Knowledge/Seed/` 10 檔（含 Seed Log）",
+			"x": 480,
+			"y": -200,
+			"width": 360,
+			"height": 222
+		},
+		{
+			"id": "ident",
+			"type": "text",
+			"text": "**Identities/** (L1)\ncore roles and principles, e.g. UK AI SA, Automated Builder\n\n**← 搬入：** `Knowledge/About Me/` 7 檔（含 MasterExperienceDB.json）",
+			"x": 920,
+			"y": -200,
+			"width": 380,
+			"height": 248
+		},
+		{
+			"id": "goals",
+			"type": "text",
+			"text": "**Goals/** (L2)\nconcrete milestones\n`parent` → Identity\n\n**← 搬入：** `Goals/` 6 檔",
+			"x": 920,
+			"y": 68,
+			"width": 380,
+			"height": 170
+		},
+		{
+			"id": "proj",
+			"type": "text",
+			"text": "**Projects/** (L4)\nfinite deliverables with a done-line\n`parent` → Plan（sprint，計入 85%）或 → Goal / Identity（非 sprint，唔計分）\n\n**← 搬入：** `Projects/` 18 檔 + `Products/` 14 檔",
+			"x": 1380,
+			"y": -200,
+			"width": 420,
+			"height": 248
+		},
+		{
+			"id": "per",
+			"type": "text",
+			"text": "**Periodic/**\nDaily: cockpit embeds `![[Actions.base#Kanban: Today]]`\nWeekly: scorecard, target 85% or more\nMonthly\nQuarterly: sprint retro and plan reset\nYearly\n\n**← 搬入：**\nDaily：52 份 Daily Operations\nMonthly：1 份（8-7-2026）\nWeekly / Quarterly / Yearly：0，新開",
+			"x": 1820,
+			"y": -200,
+			"width": 420,
+			"height": 458
+		},
+		{
+			"id": "deals",
+			"type": "text",
+			"text": "**Deals & JDs/** (L4 CRM)\ncareer JDs and Huawei B2B deals\n\n**← 搬入：** `Knowledge/Professionals/SA 01 - JD/` 51 檔\nHuawei B2B deals：0，新開",
+			"x": 1820,
+			"y": 302,
+			"width": 420,
+			"height": 248
+		},
+		{
+			"id": "meet",
+			"type": "text",
+			"text": "**Meetings/**\ncall notes, interview logs, SCQA reviews → Deals/JDs and Contacts\n\n**← 搬入：** Meeting Notes 7 + Meeting Transcript 約 40 + SCQA 筆記",
+			"x": 1820,
+			"y": 570,
+			"width": 420,
+			"height": 248
+		},
+		{
+			"id": "ppl",
+			"type": "text",
+			"text": "**Contacts & Companies/**\n`type: contact | company`\n\n**← 搬入：** `Relationship Management/` 108 檔（contact 105，company 0）",
+			"x": 1820,
+			"y": 838,
+			"width": 420,
+			"height": 196
+		},
+		{
+			"id": "know",
+			"type": "text",
+			"text": "**40 Knowledge/** flat\nno subfolders; category lives in YAML `type`\n\n**← 搬入：** 約 56 檔，零撞名，可以平放",
+			"x": 2320,
+			"y": -200,
+			"width": 380,
+			"height": 196
+		},
+		{
+			"id": "types",
+			"type": "text",
+			"text": "Merged here:\nHow-to → `how-to`\nMistakes → `lesson`\nSkills → `moc`\nAWS notes, product specs\n\n來源：`Knowledge/How-To` · `Mistakes` · `Skills` · `Professionals/AWS SAA-C03` · `GTM`",
+			"x": 2320,
+			"y": 16,
+			"width": 380,
+			"height": 326
+		},
+		{
+			"id": "plans",
+			"type": "text",
+			"text": "**Plans/** (L3)\n12-week sprint roadmaps\n`parent` → Goal\n\n**← 搬入：** 0 檔。搬完後你寫第一份 Plan",
+			"x": 920,
+			"y": 258,
+			"width": 380,
+			"height": 222
+		},
+		{
+			"id": "tasks",
+			"type": "text",
+			"text": "**Tasks/** (L5)\none action, 2h or less\n`do_date` · `estimate` · `parent` → Project · `blocked_by`\n\n**← 搬入：** `Tasks/` 85 檔。屬於 30 Actions & CRM",
+			"x": 1380,
+			"y": 68,
+			"width": 420,
+			"height": 248
+		}
+	],
+	"edges": [
+		{
+			"id": "e_ident_goals",
+			"fromNode": "ident",
+			"fromSide": "bottom",
+			"toNode": "goals",
+			"toSide": "top",
+			"label": "parent"
+		},
+		{
+			"id": "e_goals_plans",
+			"fromNode": "goals",
+			"fromSide": "bottom",
+			"toNode": "plans",
+			"toSide": "top",
+			"label": "parent"
+		},
+		{
+			"id": "e_plans_proj",
+			"fromNode": "plans",
+			"fromSide": "right",
+			"toNode": "proj",
+			"toSide": "left",
+			"label": "parent"
+		},
+		{
+			"id": "e_proj_tasks",
+			"fromNode": "proj",
+			"fromSide": "bottom",
+			"toNode": "tasks",
+			"toSide": "top",
+			"label": "parent"
+		},
+		{
+			"id": "e_tasks_per",
+			"fromNode": "tasks",
+			"fromSide": "right",
+			"toNode": "per",
+			"toSide": "left",
+			"label": "do_date"
+		},
+		{
+			"id": "e_bases_per",
+			"fromNode": "bases",
+			"fromSide": "right",
+			"toNode": "per",
+			"toSide": "left",
+			"label": "embeds"
+		},
+		{
+			"id": "e_meet_deals",
+			"fromNode": "meet",
+			"fromSide": "top",
+			"toNode": "deals",
+			"toSide": "bottom"
+		},
+		{
+			"id": "e_inbox_triage",
+			"fromNode": "inbox",
+			"fromSide": "bottom",
+			"toNode": "triage",
+			"toSide": "top"
+		},
+		{
+			"id": "e_triage_tasks",
+			"fromNode": "triage",
+			"fromSide": "right",
+			"toNode": "tasks",
+			"toSide": "left",
+			"label": "becomes"
+		},
+		{
+			"id": "e_refs_know",
+			"fromNode": "refs",
+			"fromSide": "left",
+			"toNode": "know",
+			"toSide": "right",
+			"label": "distil"
+		}
+	]
+}

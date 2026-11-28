@@ -1,0 +1,35 @@
+filters:
+  and:
+    - file.hasTag("task")
+formulas:
+  quadrant: if(eisenhower == "q1", 1, if(eisenhower == "q2", 2, if(eisenhower == "q3", 3, if(eisenhower == "q4", 4, 9))))
+views:
+  - type: table
+    name: Board
+    filters:
+      and:
+        - status != "done"
+        - status != "cancelled"
+        - parent.isEmpty() == false
+    groupBy:
+      property: status
+      direction: ASC
+    order:
+      - eisenhower
+      - file.name
+      - due
+      - parent
+      - scheduled
+    sort:
+      - property: parent
+        direction: ASC
+      - property: formula.quadrant
+        direction: ASC
+      - property: tasknotes_manual_order
+        direction: DESC
+    options:
+      columnWidth: 280
+      hideEmptyColumns: true
+    columnOrder: '{"note.status":["doing","todo","hold"]}'
+    columnWidth: 320
+    expandedRelationshipFilterMode: inherit

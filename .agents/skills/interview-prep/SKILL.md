@@ -17,16 +17,16 @@ The skill never hardcodes stories or checklists — every stage reads its asset 
 
 | File | Used by |
 |---|---|
-| `Knowledge/Source/Job Hunt/Presales Journey/00_Master System/Interview Prep SOP.md` | Reference for the full sequence, budgets, done-lines |
-| `Knowledge/Source/Job Hunt/Presales Journey/00_Master System/Master Story Bank.md` | `brief` (story selection) |
-| `Knowledge/Source/Job Hunt/Presales Journey/00_Master System/CV Writing Rules.md` | `brief` (tone: humanised, no em/en dashes) |
-| `Knowledge/Source/Job Hunt/Presales Journey/00_Master System/Pre-flight Checklist.md` | `preflight` |
-| `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Role Brief.md` | `start` (seeds the research prompt), `brief` (JD keywords) |
-| `Template/Interview Prep Tracker Template.md` | Fallback shape if a tracker must be created by hand |
+| `50 References/Job Hunt/Presales Journey/00_Master System/Interview Prep SOP.md` | Reference for the full sequence, budgets, done-lines |
+| `50 References/Job Hunt/Presales Journey/00_Master System/Master Story Bank.md` | `brief` (story selection) |
+| `50 References/Job Hunt/Presales Journey/00_Master System/CV Writing Rules.md` | `brief` (tone: humanised, no em/en dashes) |
+| `50 References/Job Hunt/Presales Journey/00_Master System/Pre-flight Checklist.md` | `preflight` |
+| `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Role Brief.md` | `start` (seeds the research prompt), `brief` (JD keywords) |
+| `00 System/Templates/Interview Prep Tracker Template.md` | Fallback shape if a tracker must be created by hand |
 
 The tracker note is the only piece of durable state. It carries `type: interview-prep-tracker`, `company`, `role`, `stage`, `interview_date`, `status`, and the Stage Checklist.
 
-**Output locations.** Use exactly `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/`. Research prompt and pasted research output go in `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/`; brief and stories go in `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/`. `00_Master System/` holds standing assets only and is read-only to this skill. Never create application files at the Job Hunt or vault root.
+**Output locations.** Use exactly `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/`. Research prompt and pasted research output go in `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/`; brief and stories go in `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/`. `00_Master System/` holds standing assets only and is read-only to this skill. Never create application files at the Job Hunt or vault root.
 
 ## Universal rules
 
@@ -50,18 +50,18 @@ The tracker note is the only piece of durable state. It carries `type: interview
 1. Announce budget (15 min) and done-line.
 2. Search the vault for an existing `type: interview-prep-tracker` note for this company.
    - Found → confirm it with Kess, continue.
-   - Not found → tell Kess to run `Ctrl+Shift+I` to insert `Template/Interview Prep Tracker Template.md` and fill company/role/stage/interview date. If Kess cannot do that right now, create the tracker note directly using the same frontmatter and body shape as the template, asking Kess for company, role, stage, and interview datetime in chat.
+   - Not found → tell Kess to run `Ctrl+Shift+I` to insert `00 System/Templates/Interview Prep Tracker Template.md` and fill company/role/stage/interview date. If Kess cannot do that right now, create the tracker note directly using the same frontmatter and body shape as the template, asking Kess for company, role, stage, and interview datetime in chat.
 3. Ask Kess to confirm, one at a time, as human steps — do not assume either:
    - "Booked the interview slot, ≤48h out — confirm?"
    - "Told your partner — confirm?"
-4. Write `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/Research Prompt - <Company>.md`: one self-contained, paste-ready Gemini Deep Research prompt. Read `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Role Brief.md` first and weave the role context in. The prompt must ask for, in this order:
+4. Write `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/Research Prompt - <Company>.md`: one self-contained, paste-ready Gemini Deep Research prompt. Read `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Role Brief.md` first and weave the role context in. The prompt must ask for, in this order:
    - **How this business makes money**: who pays, for what, pricing model, revenue mix, and the two or three levers that actually drive revenue growth right now.
    - **Market structure and position**: market size and shape, where this company sits, what a general manager of this business would worry about this year.
    - **Competitors**: main rivals, how this company wins and loses deals.
    - **Recent news and strategy**: last 12 months — funding, launches, leadership, direction.
    - **Role context**: given the JD (paste key lines from Role Brief into the prompt), how this role connects to the revenue levers above; what the hiring manager likely needs this hire to fix.
    - Instruct Gemini to answer under those exact headers so the output pastes back cleanly.
-5. Tell Kess: paste the prompt into Gemini Deep Research now (phone is fine), then close the laptop. When the report is ready — tonight or tomorrow — paste it into `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/Research Output - <Company>.md`.
+5. Tell Kess: paste the prompt into Gemini Deep Research now (phone is fine), then close the laptop. When the report is ready — tonight or tomorrow — paste it into `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/Research Output - <Company>.md`.
 6. Say explicitly: **"No reading tonight."**
 7. Tick T0 in the tracker, timestamp it, stop. Do not chain into `brief`.
 
@@ -69,12 +69,12 @@ The tracker note is the only piece of durable state. It carries `type: interview
 
 1. Announce budget (45 min) and done-line.
 2. Resolve the company folder from the tracker's `company` field. Confirm with Kess if more than one folder plausibly matches.
-3. Check `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/Research Output - <Company>.md`.
+3. Check `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Research/Research Output - <Company>.md`.
    - **Missing or empty → stop.** Tell Kess to paste the Gemini output there first (and where the prompt file is if it never ran). Do not write a brief from thin air.
-4. Read the research output plus the canonical `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Role Brief.md`, `Knowledge/Source/Job Hunt/Presales Journey/00_Master System/Master Story Bank.md`, and `Knowledge/Source/Job Hunt/Presales Journey/00_Master System/CV Writing Rules.md`. Filter the Story Bank by evidence status before drafting. Kess reads none of these — only the two finished artefacts.
+4. Read the research output plus the canonical `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Role Brief.md`, `50 References/Job Hunt/Presales Journey/00_Master System/Master Story Bank.md`, and `50 References/Job Hunt/Presales Journey/00_Master System/CV Writing Rules.md`. Filter the Story Bank by evidence status before drafting. Kess reads none of these — only the two finished artefacts.
 5. Draft the why-company answer yourself first (≤90 words, conversational, no em or en dashes, humanised per CV Writing Rules). Both artefacts need it, so it is written once, up front.
 6. Dispatch **two subagents in parallel**, handing each the research output, the Role Brief context, and the why-company draft (if subagents are unavailable, write the brief first, then the stories):
-   - **Brief writer** → `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/Interview Brief - <Company>.md`, structured as the five questions (frontmatter `structure: five-questions`):
+   - **Brief writer** → `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/Interview Brief - <Company>.md`, structured as the five questions (frontmatter `structure: five-questions`):
      - **Voice**: written AS the hiring manager, addressed to Kess. Opens by saying the five questions are the interview's agenda: the first four are answered here, the fifth only gets candidate material.
      - **Q1 — What they sell**: product, pricing model, who they position against.
      - **Q2 — Who they sell to**: buyer profile, named customers, company context (founding, funding, size).
@@ -83,13 +83,13 @@ The tracker note is the only piece of durable state. It carries `type: interview
      - **Q5 — Candidate experiences**: a table of pain → `ELIGIBLE` story + short factual reminder. **Never write the connecting argument** — no "this proves I can..." sentences anywhere; the bridge is Kess's, spoken in the drill.
      - **Annex**: 2–3 HM worries with evidence-backed counters, the why-company answer from step 5, and any tactical reminder (e.g. salary).
      - **~One page.** No em/en dashes anywhere in the English prose.
-   - **Story picker** → `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/Top 5 Stories - <Company>.md`:
+   - **Story picker** → `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/Top 5 Stories - <Company>.md`:
      - Pick up to 5 of the best `ELIGIBLE` Deck B stories from the Master Story Bank for this role and company. Never select, copy or recommend a `REVIEW_REQUIRED` story. If fewer than 5 are eligible, include only the eligible stories and name the uncovered question themes as gaps. Selection is weighted toward stories that can end in a revenue-shaped outcome for this company — Kenny rule: every selected story should let Kess draw a direct link between what he did and how a business makes money.
      - Copy each story's full speakable text with every `[FILL]` and `[Link: ...]` slot resolved from the research output; keep the bolded anchor points bold; close each story with its one-line revenue tie to this company.
      - Top of file: the compulsory anchors (A1 intro from the bank, why-company from step 5) so the file is fully self-contained — Kess never opens another note.
      - Bottom of file: a small selector table (question theme → which story), for use during the voice-AI mock.
      - If the file already exists for this company, overwrite it fresh.
-7. After both subagents finish, write `Knowledge/Source/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/Bridge Drill Prompt - <Company>.md`: one self-contained, paste-ready GPT Voice block (model it on `Companies/Cogna/Interview/Bridge Drill Prompt - Cogna.md`). It must contain:
+7. After both subagents finish, write `50 References/Job Hunt/Presales Journey/Companies/<Company — Role>/Interview/Bridge Drill Prompt - <Company>.md`: one self-contained, paste-ready GPT Voice block (model it on `Companies/Cogna/Interview/Bridge Drill Prompt - Cogna.md`). It must contain:
    - **Rules**: short turns, one question at a time; never supply an answer Kess has not attempted; check every answer against the answer key and make him re-say corrections; push toward ~60-second answers; **never author a bridge — challenge and reject only**.
    - **Phase 1**: questions 1–4, asked one at a time, answered from memory.
    - **Phase 2**: one Q5 pain at a time — Kess names the experience and builds the connection himself; generic or superficial bridges get rejected for another attempt; pains he cannot connect get flagged plainly as uncovered.
