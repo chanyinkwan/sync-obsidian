@@ -26,6 +26,10 @@ Tick a box when the milestone is done. Each tick moves the Goal bar on Home.
 - During the week: Daily holds the Doing list; Home shows the score.
 - The week closes itself on Sunday night: unfinished tasks score 0 and come back as candidates.
 
+### Failed
+Why??
+Consultation section used up all energy
+Too much AI Short videos
 ## Weekly locks (auto)
 ```dataviewjs
 await dv.view("00 System/Scripts/scorecard", { show: ["locks"] });

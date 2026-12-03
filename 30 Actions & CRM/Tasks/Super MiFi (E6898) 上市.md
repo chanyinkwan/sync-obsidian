@@ -3,7 +3,6 @@ status: doing
 priority: high
 scheduled: 2026-08-19
 parent:
-  - "[[Client Training]]"
   - "[[Amazon GTM Management]]"
   - "[[E6898]]"
 dateCreated: 2026-08-19T16:04:31.948+01:00

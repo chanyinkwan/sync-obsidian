@@ -1,15 +1,16 @@
 ---
-status: doing
+status: done
 priority: high
 parent:
   - "[[Amazon GTM Management]]"
 dateCreated: 2026-11-17T16:50:45.752+00:00
-dateModified: 2026-11-17T17:15:48.138+00:00
+dateModified: 2026-12-03T09:48:19.334+00:00
 tags:
   - task
 eisenhower: q1
 tasknotes_manual_order: tntmzzzzzzzw
 due: 2026-11-18
+completedDate: 2026-12-03
 ---
 
 ## Relevant Meeting

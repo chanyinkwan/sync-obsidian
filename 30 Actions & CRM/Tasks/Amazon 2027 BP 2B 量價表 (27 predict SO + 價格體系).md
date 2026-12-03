@@ -1,5 +1,5 @@
 ---
-status: done
+status: doing
 priority: high
 scheduled: 2026-11-02
 due: 2026-11-02
@@ -7,7 +7,7 @@ parent:
   - "[[Amazon GTM Management]]"
 timeEstimate: 600
 dateCreated: 2026-10-28T17:30:00.000+00:00
-dateModified: 2026-11-17T16:58:25.676+00:00
+dateModified: 2026-11-30T09:40:34.942+00:00
 tags:
   - task
 eisenhower: q1
@@ -17,7 +17,6 @@ stakeholders:
   - 碧斐
   - 丁程
   - Ziyi
-completedDate: 2026-11-17
 ---
 
 ## Ask as received
@@ -55,14 +54,13 @@ completedDate: 2026-11-17
 | 德華 | 定價匯率 1.1576 定 1.1195 | todo |  |
 | 碧斐 | iPrice 窗口起點（2027-01 定 2026-12） | todo |  |
 
-## Open risk
-- Rule 2 銷毛門檻（平銷 >33%、Promo >30%、大促 >26%）V1 價只有 H165 全過；V2 價後 E6888 同 E5586 大促檔仍低過 23%。
-- H173 係 2027 第二大 SKU，但基準只有 4 個月真數。
 
 ## Next move
 1. iPrice 重貼 H153（`iPrice粘贴块 v2` 第 22–29 行），export 後填表
 2. 決定 H173 / B636 因子，改 `27 predict SO` P36、P43、P50
 3. 兩樣做完改 status → done
+
+改成by week prediction then close file
 
 
 then talk about the work what i am currently working on: these are arranged in priority:
