@@ -17,3 +17,5 @@ Thumbs.db
 # Local isolated feature worktrees
 .worktrees/
 
+__pycache__/
+.claude/settings.local.json
