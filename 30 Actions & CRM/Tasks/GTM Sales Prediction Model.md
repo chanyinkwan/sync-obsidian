@@ -1,10 +1,10 @@
 ---
-status: todo
+status: doing
 priority: high
 parent:
   - "[[Amazon GTM Management]]"
 dateCreated: 2026-11-30T14:44:52.083+00:00
-dateModified: 2026-11-30T14:44:52.083+00:00
+dateModified: 2026-12-04T11:01:52.806+00:00
 tags:
   - task
 eisenhower: q3
